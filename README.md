@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hey, I'm Yananai
 
-<!--
-**yananai-chiwuta/yananai-chiwuta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Forma Nôrden](https://formanorden.com), a GTM engineering agency 
+building signal-driven revenue infrastructure for B2B companies, mostly in Tech, SaaS, and a few agencies.
 
-Here are some ideas to get you started:
+Outbound, content, and paid demand built as a coordinated engine. Not 
+isolated campaigns.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I open-source the playbooks, workflows, and automation tools we build and 
+use internally.
+
+**What's here:**
+- GTM workflow playbooks
+- Skill packs for outbound and enrichment automation
+- ABM system templates and scoring frameworks
+- Outbound infrastructure documentation
+
+If something saves you time, star the repo.
+
+**Find me elsewhere:**
+
+[Forma Nôrden](https://formanorden.com) · [LinkedIn](https://linkedin.com/in/yananai-chiwuta)

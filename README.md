@@ -1,7 +1,7 @@
 ## Hey, I'm Yananai
 
-Founder of [Forma Nôrden](https://formanorden.com), a GTM engineering agency 
-building signal-driven revenue infrastructure for B2B companies, mostly in Tech, SaaS, and a few agencies.
+GTM engineer and founder of [Forma Nôrden](https://formanorden.com/), building 
+signal-driven revenue infrastructure for B2B companies.
 
 Outbound, content, and paid demand built as a coordinated engine. Not 
 isolated campaigns.

@@ -1,10 +1,10 @@
 ## Hey, I'm Yananai
 
-GTM engineer and founder of [Forma Nôrden](https://formanorden.com/), building 
-signal-driven revenue infrastructure for B2B companies.
+Founder of [Forma Nôrden](https://formanorden.com/), building outbound
+and revenue-tracking systems for B2B companies.
 
-Outbound, content, and paid demand built as a coordinated engine. Not 
-isolated campaigns.
+I also founded [GTM Wars](https://gtmwars.com), a discovery and launch platform
+for go-to-market software.
 
 I open-source the playbooks, workflows, and automation tools we build and 
 use internally.
@@ -19,4 +19,4 @@ If something saves you time, star the repo.
 
 **Find me elsewhere:**
 
-[Forma Nôrden](https://formanorden.com) · [LinkedIn](https://linkedin.com/in/yananai-chiwuta)
+[Forma Nôrden](https://formanorden.com) · [GTM Wars](https://gtmwars.com) · [LinkedIn](https://linkedin.com/in/yananai-chiwuta)
